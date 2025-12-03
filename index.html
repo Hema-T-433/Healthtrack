@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthTrack – Patient Wellness Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h2 class="logo">HealthTrack</h2>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active"><i class="fa fa-chart-line"></i> Overview</a></li>
+                    <li><a href="#"><i class="fa fa-calendar-check"></i> Appointments</a></li>
+                    <li><a href="#"><i class="fa fa-pills"></i> Prescriptions</a></li>
+                    <li><a href="#"><i class="fa fa-file-medical"></i> Reports</a></li>
+                    <li><a href="#"><i class="fa fa-gear"></i> Settings</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="profile">
+                    <img src="https://wallpapers.com/images/hd/professional-profile-pictures-1080-x-1080-460wjhrkbwdcp1ig.jpg"
+                        alt="Profile" />
+                    <h3>John Doe</h3>
+                </div>
+                <i class="fa-regular fa-bell notification"></i>
+            </header>
+
+            <section class="metrics">
+                <div class="card"><i class="fa fa-heartbeat"></i>
+                    <h3>Heart Rate</h3>
+                    <p>78 bpm</p>
+                </div>
+                <div class="card"><i class="fa fa-stethoscope"></i>
+                    <h3>Blood Pressure</h3>
+                    <p>120/80 mmHg</p>
+                </div>
+                <div class="card"><i class="fa fa-lungs"></i>
+                    <h3>Oxygen Level</h3>
+                    <p>98%</p>
+                </div>
+                <div class="card"><i class="fa fa-weight-scale"></i>
+                    <h3>BMI</h3>
+                    <p>22.5</p>
+                </div>
+            </section>
+
+            <section class="appointments">
+                <h2>Upcoming Appointments</h2>
+                <table>
+                    <tr>
+                        <th>Date</th>
+                        <th>Doctor</th>
+                        <th>Type</th>
+                    </tr>
+                    <tr>
+                        <td>12 Dec 2025</td>
+                        <td>Dr. Smith</td>
+                        <td>General Checkup</td>
+                    </tr>
+                    <tr>
+                        <td>20 Dec 2025</td>
+                        <td>Dr. Allen</td>
+                        <td>Dermatology</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section class="prescriptions">
+                <h2>Prescriptions</h2>         
+                <ul>
+                    <li><strong>Amoxicillin</strong> – 1 tablet/day (Dr. Smith) – 5 days</li>
+                    <li><strong>Vitamin D</strong> – 1 capsule/day (Dr. Allen) – 30 days</li>
+                </ul>
+            </section>
+        </main>
+
+        <aside class="profile-section">
+            <h2>Patient Profile</h2>
+            <p><strong>Name:</strong> John Doe</p>
+            <p><strong>Age:</strong> 29</p>
+            <p><strong>Gender:</strong> Male</p>
+            <p><strong>Email:</strong> johndoe@gmail.com</p>
+            <p><strong>Phone:</strong> 9876543210</p>
+            <p><strong>Doctor Assigned:</strong> Dr. Smith</p>
+        </aside>
+    </div>
+</body>
+
+</html>
